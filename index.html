@@ -1,7 +1,7 @@
-<html lang="en" webcrx=""><head>
+<html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Sow papa 🎂</title>
+<title>Happy Birthday Sowndhu papa 🎂</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&amp;family=Lato:wght@300;400;700&amp;family=Dancing+Script:wght@700&amp;display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -402,17 +402,75 @@
     .gallery-item.big { grid-column: span 2; }
     .message-card { padding: 2rem 1.5rem; }
   }
+
+  /* ---- MUSIC PLAYER ---- */
+  #music-btn {
+    position: fixed;
+    bottom: 24px; right: 24px;
+    z-index: 1000;
+    background: linear-gradient(135deg, var(--rose), var(--rose-deep));
+    border: none; border-radius: 50%;
+    width: 58px; height: 58px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 6px 24px rgba(232,83,110,0.5);
+    display: flex; align-items: center; justify-content: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    animation: musicPulse 2s ease-in-out infinite;
+  }
+  #music-btn:hover { transform: scale(1.1); }
+  @keyframes musicPulse {
+    0%,100%{ box-shadow: 0 6px 24px rgba(232,83,110,0.5); }
+    50%    { box-shadow: 0 6px 40px rgba(232,83,110,0.8), 0 0 0 10px rgba(232,83,110,0.12); }
+  }
+  #music-label {
+    position: fixed;
+    bottom: 92px; right: 14px;
+    z-index: 1000;
+    background: rgba(26,10,16,0.92);
+    border: 1px solid rgba(232,83,110,0.4);
+    border-radius: 20px;
+    padding: 0.45rem 1.1rem;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1rem;
+    color: var(--rose-light);
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.4s, transform 0.4s;
+    pointer-events: none;
+  }
+  #music-label.show { opacity: 1; transform: translateY(0); }
+  .note {
+    position: fixed; bottom: 54px; right: 54px;
+    font-size: 1.3rem; pointer-events: none; z-index: 999; opacity: 0;
+    animation: noteFloat 2.2s ease-out forwards;
+  }
+  @keyframes noteFloat {
+    0%  { opacity:0; transform:translate(0,0) scale(0.5) rotate(0deg); }
+    20% { opacity:1; }
+    100%{ opacity:0; transform:translate(var(--tx), var(--ty)) scale(1.1) rotate(25deg); }
+  }
 </style>
-<script src="blob:https://sowpapa-bday.vercel.app/560a820d-0011-4bb7-9584-836d65ca9697"></script><script src="blob:https://sowpapa-bday.vercel.app/1f335f50-bc0e-4f1a-bbdd-8bdb90770c96"></script></head>
-<img class="safum-vpn-status" id="kbdlpfmnciffgllhfijijnakeipkngbe-img" src="chrome-extension://kbdlpfmnciffgllhfijijnakeipkngbe/web_accessible_resources/status_on.png" alt="status"><body>
+</head>
+<body>
+
+<!-- Background Audio -->
+<audio id="bg-audio" loop="">
+  <source src="nee-kavithaigala.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Music toggle -->
+<button id="music-btn" onclick="toggleMusic()" title="♪ Nee Kavithaigala">🎵</button>
+<div id="music-label" class="">♪ Tap to play Nee Kavithaigala</div>
 
 <canvas id="confetti-canvas" width="430" height="932"></canvas>
-<div id="particles"><span class="heart-particle" style="left: 59.335vw; font-size: 1.08899rem; animation-duration: 6.64972s; animation-delay: 3.31208s;">💖</span><span class="heart-particle" style="left: 86.3589vw; font-size: 1.87025rem; animation-duration: 15.0003s; animation-delay: 5.75608s;">✨</span><span class="heart-particle" style="left: 82.8623vw; font-size: 2.14972rem; animation-duration: 11.2334s; animation-delay: 5.18976s;">💕</span><span class="heart-particle" style="left: 54.3594vw; font-size: 1.15357rem; animation-duration: 14.3753s; animation-delay: 4.26732s;">🌸</span><span class="heart-particle" style="left: 74.7758vw; font-size: 1.24508rem; animation-duration: 12.0963s; animation-delay: 0.39427s;">💖</span><span class="heart-particle" style="left: 82.738vw; font-size: 2.11625rem; animation-duration: 14.0756s; animation-delay: 3.46673s;">🌸</span><span class="heart-particle" style="left: 78.4762vw; font-size: 1.46325rem; animation-duration: 12.0266s; animation-delay: 3.96232s;">💕</span><span class="heart-particle" style="left: 90.5604vw; font-size: 1.08206rem; animation-duration: 9.35792s; animation-delay: 7.33415s;">💗</span><span class="heart-particle" style="left: 35.5656vw; font-size: 1.12358rem; animation-duration: 12.262s; animation-delay: 2.65903s;">💝</span><span class="heart-particle" style="left: 73.0803vw; font-size: 1.61083rem; animation-duration: 13.3597s; animation-delay: 1.29511s;">🌸</span><span class="heart-particle" style="left: 38.3191vw; font-size: 1.94854rem; animation-duration: 8.34383s; animation-delay: 3.90699s;">✨</span><span class="heart-particle" style="left: 49.6821vw; font-size: 1.2623rem; animation-duration: 8.84493s; animation-delay: 2.57598s;">💕</span><span class="heart-particle" style="left: 25.7653vw; font-size: 0.834968rem; animation-duration: 13.3176s; animation-delay: 0.228137s;">💝</span><span class="heart-particle" style="left: 63.216vw; font-size: 1.7395rem; animation-duration: 6.5533s; animation-delay: 0.783442s;">💝</span><span class="heart-particle" style="left: 85.6205vw; font-size: 2.02096rem; animation-duration: 10.3112s; animation-delay: 2.38789s;">💝</span><span class="heart-particle" style="left: 13.4961vw; font-size: 1.00528rem; animation-duration: 8.54999s; animation-delay: 1.34108s;">💗</span><span class="heart-particle" style="left: 58.9495vw; font-size: 1.99703rem; animation-duration: 11.4269s; animation-delay: 1.17441s;">🌸</span><span class="heart-particle" style="left: 75.5155vw; font-size: 1.18355rem; animation-duration: 11.3792s; animation-delay: 7.51574s;">💕</span><span class="heart-particle" style="left: 29.8932vw; font-size: 1.13545rem; animation-duration: 13.1664s; animation-delay: 6.02766s;">❤️</span><span class="heart-particle" style="left: 87.7302vw; font-size: 1.05963rem; animation-duration: 12.3276s; animation-delay: 3.09736s;">💖</span><span class="heart-particle" style="left: 65.6305vw; font-size: 0.871336rem; animation-duration: 8.65875s; animation-delay: 5.09743s;">💗</span><span class="heart-particle" style="left: 47.421vw; font-size: 1.29976rem; animation-duration: 14.369s; animation-delay: 5.38585s;">💕</span><span class="heart-particle" style="left: 17.0445vw; font-size: 2.02383rem; animation-duration: 15.2844s; animation-delay: 2.27237s;">✨</span><span class="heart-particle" style="left: 58.6475vw; font-size: 0.851213rem; animation-duration: 14.8592s; animation-delay: 7.02156s;">💕</span><span class="heart-particle" style="left: 5.08377vw; font-size: 1.82253rem; animation-duration: 6.75514s; animation-delay: 2.969s;">💗</span><span class="heart-particle" style="left: 84.6402vw; font-size: 0.897412rem; animation-duration: 11.5605s; animation-delay: 6.56619s;">💝</span><span class="heart-particle" style="left: 80.4344vw; font-size: 1.15104rem; animation-duration: 6.45471s; animation-delay: 4.33213s;">💗</span><span class="heart-particle" style="left: 13.7201vw; font-size: 1.08139rem; animation-duration: 7.31699s; animation-delay: 4.56377s;">💝</span><span class="heart-particle" style="left: 25.1115vw; font-size: 1.7702rem; animation-duration: 10.9974s; animation-delay: 6.03354s;">💖</span><span class="heart-particle" style="left: 15.6612vw; font-size: 1.93512rem; animation-duration: 6.57192s; animation-delay: 2.51385s;">❤️</span><span class="heart-particle" style="left: 64.1589vw; font-size: 1.64936rem; animation-duration: 12.9143s; animation-delay: 7.14491s;">❤️</span><span class="heart-particle" style="left: 48.6748vw; font-size: 0.829461rem; animation-duration: 11.2752s; animation-delay: 4.57455s;">💖</span><span class="heart-particle" style="left: 22.6617vw; font-size: 1.54881rem; animation-duration: 8.2255s; animation-delay: 7.73419s;">💗</span><span class="heart-particle" style="left: 31.2306vw; font-size: 1.97034rem; animation-duration: 12.3975s; animation-delay: 4.09052s;">💗</span><span class="heart-particle" style="left: 16.7144vw; font-size: 1.37575rem; animation-duration: 7.00512s; animation-delay: 4.69934s;">❤️</span><span class="heart-particle" style="left: 22.7363vw; font-size: 2.03973rem; animation-duration: 10.2696s; animation-delay: 6.5597s;">💖</span><span class="heart-particle" style="left: 33.8715vw; font-size: 1.55128rem; animation-duration: 6.83368s; animation-delay: 4.63172s;">🌸</span><span class="heart-particle" style="left: 5.95284vw; font-size: 1.17156rem; animation-duration: 15.7029s; animation-delay: 5.28144s;">❤️</span><span class="heart-particle" style="left: 20.3243vw; font-size: 1.05177rem; animation-duration: 14.7915s; animation-delay: 0.292389s;">💕</span><span class="heart-particle" style="left: 64.0435vw; font-size: 0.977423rem; animation-duration: 15.5129s; animation-delay: 0.438143s;">❤️</span><span class="heart-particle" style="left: 68.1484vw; font-size: 1.61983rem; animation-duration: 15.9584s; animation-delay: 0.633634s;">🌸</span><span class="heart-particle" style="left: 89.4276vw; font-size: 1.14047rem; animation-duration: 8.55551s; animation-delay: 4.68379s;">💗</span><span class="heart-particle" style="left: 9.67858vw; font-size: 0.804341rem; animation-duration: 15.1192s; animation-delay: 6.54073s;">💝</span><span class="heart-particle" style="left: 22.1754vw; font-size: 2.18701rem; animation-duration: 6.89279s; animation-delay: 1.79777s;">💗</span><span class="heart-particle" style="left: 47.5507vw; font-size: 1.28838rem; animation-duration: 15.8811s; animation-delay: 2.024s;">✨</span><span class="heart-particle" style="left: 86.3578vw; font-size: 1.08775rem; animation-duration: 9.14022s; animation-delay: 0.513514s;">🌸</span><span class="heart-particle" style="left: 20.0158vw; font-size: 0.922253rem; animation-duration: 7.8763s; animation-delay: 4.89493s;">✨</span><span class="heart-particle" style="left: 13.146vw; font-size: 2.18524rem; animation-duration: 14.4488s; animation-delay: 0.773356s;">✨</span><span class="heart-particle" style="left: 4.20022vw; font-size: 1.35463rem; animation-duration: 15.4947s; animation-delay: 4.42661s;">💕</span><span class="heart-particle" style="left: 10.4559vw; font-size: 1.32477rem; animation-duration: 14.9298s; animation-delay: 3.44857s;">🌸</span><span class="heart-particle" style="left: 7.49111vw; font-size: 1.75626rem; animation-duration: 12.0123s; animation-delay: 5.45802s;">💗</span><span class="heart-particle" style="left: 75.2296vw; font-size: 1.39322rem; animation-duration: 14.257s; animation-delay: 7.50768s;">✨</span><span class="heart-particle" style="left: 45.3535vw; font-size: 2.12192rem; animation-duration: 7.87901s; animation-delay: 5.55936s;">💗</span><span class="heart-particle" style="left: 16.8649vw; font-size: 1.36235rem; animation-duration: 9.64904s; animation-delay: 1.61954s;">✨</span><span class="heart-particle" style="left: 34.6708vw; font-size: 2.13223rem; animation-duration: 10.6696s; animation-delay: 3.80962s;">💕</span><span class="heart-particle" style="left: 26.4311vw; font-size: 1.20457rem; animation-duration: 7.75183s; animation-delay: 6.64154s;">💗</span></div>
+<div id="particles"><span class="heart-particle" style="left: 39.337vw; font-size: 1.07829rem; animation-duration: 11.6594s; animation-delay: 5.49722s;">💖</span><span class="heart-particle" style="left: 4.14812vw; font-size: 0.955503rem; animation-duration: 15.0071s; animation-delay: 3.72767s;">❤️</span><span class="heart-particle" style="left: 61.2625vw; font-size: 1.85392rem; animation-duration: 12.736s; animation-delay: 2.13969s;">💖</span><span class="heart-particle" style="left: 83.9111vw; font-size: 1.50215rem; animation-duration: 11.7106s; animation-delay: 0.738724s;">💝</span><span class="heart-particle" style="left: 83.8562vw; font-size: 1.20769rem; animation-duration: 15.3458s; animation-delay: 0.198553s;">💕</span><span class="heart-particle" style="left: 20.2978vw; font-size: 2.13571rem; animation-duration: 11.3226s; animation-delay: 6.38743s;">💖</span><span class="heart-particle" style="left: 90.3345vw; font-size: 1.81105rem; animation-duration: 10.0637s; animation-delay: 3.94651s;">✨</span><span class="heart-particle" style="left: 43.0495vw; font-size: 1.35856rem; animation-duration: 11.2931s; animation-delay: 2.39638s;">✨</span><span class="heart-particle" style="left: 46.9907vw; font-size: 0.821122rem; animation-duration: 10.6505s; animation-delay: 2.96956s;">💕</span><span class="heart-particle" style="left: 71.89vw; font-size: 2.01271rem; animation-duration: 15.0303s; animation-delay: 7.68851s;">💖</span><span class="heart-particle" style="left: 85.7287vw; font-size: 1.84494rem; animation-duration: 7.77721s; animation-delay: 2.32779s;">💝</span><span class="heart-particle" style="left: 66.1276vw; font-size: 2.19275rem; animation-duration: 10.8872s; animation-delay: 7.46195s;">✨</span><span class="heart-particle" style="left: 20.783vw; font-size: 2.03452rem; animation-duration: 11.396s; animation-delay: 2.19054s;">💖</span><span class="heart-particle" style="left: 54.7463vw; font-size: 0.973402rem; animation-duration: 13.2269s; animation-delay: 2.668s;">💖</span><span class="heart-particle" style="left: 88.9975vw; font-size: 2.07153rem; animation-duration: 6.86737s; animation-delay: 7.45795s;">💗</span><span class="heart-particle" style="left: 65.4807vw; font-size: 2.07983rem; animation-duration: 9.00926s; animation-delay: 6.60243s;">💗</span><span class="heart-particle" style="left: 99.5696vw; font-size: 1.52265rem; animation-duration: 10.4013s; animation-delay: 2.10628s;">✨</span><span class="heart-particle" style="left: 97.8204vw; font-size: 1.07301rem; animation-duration: 11.5268s; animation-delay: 2.23304s;">❤️</span><span class="heart-particle" style="left: 66.6384vw; font-size: 0.920067rem; animation-duration: 12.5558s; animation-delay: 2.31088s;">🌸</span><span class="heart-particle" style="left: 12.9759vw; font-size: 1.61904rem; animation-duration: 14.2067s; animation-delay: 0.605295s;">🌸</span><span class="heart-particle" style="left: 34.3875vw; font-size: 1.99562rem; animation-duration: 11.8231s; animation-delay: 4.6633s;">💖</span><span class="heart-particle" style="left: 92.926vw; font-size: 1.60836rem; animation-duration: 14.8964s; animation-delay: 4.21138s;">💖</span><span class="heart-particle" style="left: 65.6236vw; font-size: 1.81635rem; animation-duration: 12.3142s; animation-delay: 4.46637s;">💗</span><span class="heart-particle" style="left: 13.1979vw; font-size: 2.09911rem; animation-duration: 15.5731s; animation-delay: 4.33545s;">🌸</span><span class="heart-particle" style="left: 24.5032vw; font-size: 1.76597rem; animation-duration: 10.3275s; animation-delay: 4.7385s;">❤️</span><span class="heart-particle" style="left: 86.8106vw; font-size: 1.06072rem; animation-duration: 9.42117s; animation-delay: 7.5177s;">✨</span><span class="heart-particle" style="left: 17.2347vw; font-size: 1.95657rem; animation-duration: 11.9545s; animation-delay: 1.64827s;">💕</span><span class="heart-particle" style="left: 35.7443vw; font-size: 1.93048rem; animation-duration: 6.91769s; animation-delay: 3.04964s;">💖</span></div>
 
 <!-- HERO -->
 <section class="hero">
   <p class="date-tag">29 · May · 2026</p>
-  <h1>Happy Birthday,<br><span>My Sow papa ❤️</span></h1>
+  <h1>Happy Birthday,<br><span>My Sowndhu papa ❤️</span></h1>
   <p class="hero-sub">Every day with you is a gift I cherish forever.</p>
   <div class="scroll-hint">
     <span>Scroll</span>
@@ -510,9 +568,9 @@
   <p class="section-label">The moment is here</p>
   <h2 id="countdown-title">Counting down to your special day 🎂</h2>
   <div class="countdown-display" id="countdown-display"><div class="count-box"><span class="count-num" id="cd-d">00</span><span class="count-label">Days</span></div>
-    <div class="count-box"><span class="count-num" id="cd-h">07</span><span class="count-label">Hours</span></div>
-    <div class="count-box"><span class="count-num" id="cd-m">11</span><span class="count-label">Minutes</span></div>
-    <div class="count-box"><span class="count-num" id="cd-s">04</span><span class="count-label">Seconds</span></div>
+    <div class="count-box"><span class="count-num" id="cd-h">06</span><span class="count-label">Hours</span></div>
+    <div class="count-box"><span class="count-num" id="cd-m">52</span><span class="count-label">Minutes</span></div>
+    <div class="count-box"><span class="count-num" id="cd-s">10</span><span class="count-label">Seconds</span></div>
   </div>
   <div id="birthday-msg">🎉 Today is YOUR day! 🎉</div>
 </section>
@@ -669,8 +727,60 @@ document.querySelectorAll('.reason-card, .gallery-item, .message-card').forEach(
   el.style.transition='opacity 0.7s ease, transform 0.7s ease';
   observer.observe(el);
 });
+
+// --- Music Player ---
+let musicPlaying = false;
+const audio = document.getElementById('bg-audio');
+const musicBtn = document.getElementById('music-btn');
+const musicLabel = document.getElementById('music-label');
+const noteEmojis = ['🎵','🎶','♪','♫','💕','🌸'];
+
+function spawnNotes() {
+  for(let i=0; i<4; i++){
+    setTimeout(()=>{
+      const n = document.createElement('span');
+      n.className = 'note';
+      n.textContent = noteEmojis[Math.floor(Math.random()*noteEmojis.length)];
+      const tx = (Math.random()-0.5)*120;
+      const ty = -(60 + Math.random()*80);
+      n.style.setProperty('--tx', tx+'px');
+      n.style.setProperty('--ty', ty+'px');
+      n.style.fontSize = (0.9+Math.random()*0.8)+'rem';
+      document.body.appendChild(n);
+      setTimeout(()=> n.remove(), 2400);
+    }, i * 200);
+  }
+}
+
+let noteInterval = null;
+function toggleMusic() {
+  if (!musicPlaying) {
+    audio.play();
+    musicBtn.textContent = '⏸';
+    musicLabel.textContent = '♪ Nee Kavithaigala — playing';
+    musicLabel.classList.add('show');
+    musicPlaying = true;
+    spawnNotes();
+    noteInterval = setInterval(spawnNotes, 5000);
+    setTimeout(()=> musicLabel.classList.remove('show'), 3000);
+  } else {
+    audio.pause();
+    musicBtn.textContent = '🎵';
+    musicLabel.textContent = '♪ Paused';
+    musicLabel.classList.add('show');
+    musicPlaying = false;
+    clearInterval(noteInterval);
+    setTimeout(()=> musicLabel.classList.remove('show'), 2000);
+  }
+}
+
+// Show hint on load
+setTimeout(()=>{
+  musicLabel.textContent = '♪ Tap to play Nee Kavithaigala';
+  musicLabel.classList.add('show');
+  setTimeout(()=> musicLabel.classList.remove('show'), 3500);
+}, 2000);
 </script>
 
 
-
-</body><chatgpt-sidebar data-rendered="true" data-gpts-theme="light"></chatgpt-sidebar></html>
+</body></html>
